@@ -1,8 +1,20 @@
 # Piedra, papel o tijera
 
-Juego de piedra, papel o tijera en Python con diagrama de flujo en Raptor - Autónomo 2 Lógica de Programación
+## Integrantes
+- Jordy Steve Columba Paucar
 
-## Videos
+## Fecha
+12 de diciembre de 2026
 
-- Video 1: pendiente
-- Video 2: pendiente
+## Objetivo
+Desarrollar en Python un juego de piedra, papel o tijera contra el computador, aplicando condicionales y bucles.
+
+## Funcionalidades
+- El jugador elige piedra (1), papel (2) o tijera (3).
+- El computador elige una jugada al azar.
+- El programa decide quién gana cada ronda o si hay empate.
+- Muestra el marcador.
+- Permite jugar otra ronda o salir.
+
+## Video demostrativo
+Pendiente
