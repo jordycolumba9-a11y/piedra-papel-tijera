@@ -4,6 +4,7 @@ import random
 puntos_jugador = 0
 puntos_pc = 0
 seguir = "s"
+
 print("=== PIEDRA, PAPEL O TIJERA ===")
 print()
 
@@ -27,4 +28,4 @@ while seguir != "n":
 
     # Se muestra el marcador y se pregunta si sigue otra ronda
     print("Marcador - Jugador:", puntos_jugador, "| Computador:", puntos_pc)
-    seguir = input("¿Jugar otra ronda? (s/n): ")
+    seguir = input("¿Jugar otra ronda? (s/n): ").lower()
